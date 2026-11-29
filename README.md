@@ -30,17 +30,23 @@ You do not need fully worked-out requirements to begin. Let Cat Plan investigate
 
 See the [real examples](#real-world-examples) for the output, or [agent-specific installation](#agent-specific-installation) for global install commands.
 
+## Design Philosophy
+
+**Use human judgment where it can make the most difference to the direction of the work.**
+
+Users draw on project goals and real-world use to decide what is worth doing, what must be preserved, and which trade-offs are acceptable. AI investigates, compares approaches, and works through the details once the direction is clear. Users are responsible for the outcome and its long-term consequences. Reviewing the AI’s approach and the evidence behind its recommendations early gives users a chance to correct assumptions about constraints and scope. That can save the effort of designing, prototyping, and testing an unsuitable approach, so the plan can take shape sooner. The decisions made along the way can continue to guide the work.
+
+When a request involves complex state or fuzzy boundaries, we believe the best harness for guiding AI is the understanding, intuition, and long-term knowledge people bring to their project. We design our skills around these principles. Our plans are designed to give AI enough context to understand and continue the work while making it easier for people to read, review, and collaborate.
+
 ## Start with Requirements Analysis and Bug Investigation
 
-A capable model still needs to establish your goals, the current state of your project, its key constraints, and what would count as solving the problem. Cat Plan makes that investigation and its conclusions part of the deliverable.
+**Features and refactoring.** Describe what you want to add or change. Cat Plan examines current behavior and constraints, then recommends a design, a scope for the change, and ways to verify it.
 
-| What you want to do | What Cat Plan examines | What you can get |
-| --- | --- | --- |
-| Requirements analysis and feature planning, behavior changes, or refactoring | Goals, current behavior, constraints, reusable approaches, and design trade-offs | A requirements interpretation, design, scope, and validation approach |
-| Investigate a bug and identify a repair direction | Reproduction conditions, actual versus expected behavior, relevant paths, and root-cause evidence | Findings, proposed fixes, risks, and checks still needed |
-| Code review or design review | Responsibilities, behavior, dependencies, compatibility, and change impact | Review findings or improvement proposals, with supporting evidence |
+**Bug investigation.** Share what happened, what you expected, and any known triggers. Cat Plan follows the relevant paths and checks the evidence, then reports its findings, possible fixes, and what still needs verification.
 
-Cat Plan also supports requirements beyond coding, such as document improvements, process changes, and general planning. Clarifying goals, investigating facts, comparing approaches, and revising a plan through feedback carry over; the materials examined and the deliverables adapt to the task.
+**Code and design review.** Specify what you want reviewed or which question you want answered. Cat Plan examines the relevant responsibilities, behavior, and impact, then gives findings and recommendations backed by evidence.
+
+Cat Plan also supports document improvements, process changes, and general planning.
 
 ## How It Works
 
@@ -54,10 +60,11 @@ Cat grew out of the author's work on specific requirements and bugs in large pro
 
 ## Real-world Examples
 
-These two cases show Cat Plan outputs from bug investigation and review: how findings gain supporting evidence, and how a plan distinguishes actionable work from work that needs more information.
+These examples show how Cat Plan investigates problems, reviews proposed changes, and prepares plans for deployment.
 
 - **[Code review: narrowing the repair scope from three fixes to one](examples/plans/plan_easy_debug_component_remediation.md).** Rechecking actual callers and engine lifecycle guarantees removed two unsupported repairs and retained one HUD event-routing fix. The result is a smaller, justified implementation plan; compilation and runtime validation were not performed.
 - **[Debugging: tracing a UE 5.8 sphere-sweep contact offset](examples/plans/plan_ue58_sphere_sweep_contact_offset.md).** The investigation follows an `ImpactPoint` error into Chaos and independently checks the coordinate-space calculation. The plan remains `Partially Ready` because the actual caller and asset are missing, so project integration cannot yet be chosen.
+- **Tool deployment.** Before deploying WSL Git Scan Guard and Codex Desktop / WSL Runtime Router, the author used Cat Plan to clarify the requirements, the reasons for the proposed approach, and how to verify it. The author reviewed the plan, requested revisions, and then gave the AI the go-ahead to deploy both tools. [Game Dev AI Coding Workbench](https://github.com/fengzizz/gamedev-ai-coding-workbench#project-background)
 
 The [examples guide](examples/plans/README.md) includes the background, results, and validation limits of all three published plans, including an intended-behavior review of an animation solver.
 
