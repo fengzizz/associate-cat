@@ -254,7 +254,7 @@ Use these defined terms unchanged in normative instructions. A review report or 
 - 命中设计决策记录加载条件时，备选方案准入、决策责任和收敛规则按 `references/decision-record-rules.md` 执行；未命中时直接形成当前设计，不建立额外的方案治理机制。
 - 存在 Open 决策或阻塞性事实缺口的范围不写成 Target，不生成正式 Task。
 - 设计思路只呈现已经生效的一套当前方案；需要用户作出决策时，简短备选方案和推荐方案只保留在对应 Open 决策记录中。
-- 在设计思路中保留关键算法、关键架构、关键逻辑的设计结论、选择原因和影响；精确参数、接口签名、逐文件修改与施工顺序下沉到 Target、算法、架构或 Task 章节。
+- 在设计思路中保留关键算法、关键架构、关键逻辑的设计结论、选择原因和影响。
 - 不在设计思路中写 Task ID、文件卡片、依赖排序、Ready 或验证任务。
 
 #### 设计规划
