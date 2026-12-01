@@ -142,25 +142,16 @@ This reference is the controlled display vocabulary for Cat Plan. Each row has t
 | key | class | source_zh_cn | en | context |
 | --- | --- | --- | --- | --- |
 | `plan.task.related_decision` | label | 对应决策/约束 | Related Decision / Constraint | Link to a Decision or Sourced Constraint. |
-| `plan.task.related_change_point` | label | 对应 `change point` | Related `change point` | Object plus Action plus semantic effect. |
+| `plan.task.related_change_point` | label | 对应 `change point` | Related `change point` | Exact file and symbol or target location, action, and semantic effect, in dependency order when needed. |
 | `plan.task.responsibility` | label | `Task` 责任边界 | `Task` Responsibility Boundary | Single primary Task responsibility. |
 | `plan.task.dependencies` | label | 依赖任务 | Task Dependencies | Product dependencies between Tasks. |
 | `plan.task.implementation_card` | label | 实现卡片 | Implementation Card | Source implementation information container. |
-| `plan.task.location` | label | 准确文件、`symbol` 或目标位置 | Exact File, `symbol`, or Target Location | Exact implementation location. |
-| `plan.task.single_responsibility` | label | 单一 `Task` 责任 | Single `Task` Responsibility | The Task's one primary responsibility. |
-| `plan.task.inputs_outputs` | label | 输入输出 | Inputs and Outputs | Behavioral interface, not user response formatting. |
-| `plan.task.preconditions` | label | 前置条件与不变量 | Preconditions and Invariants | Start conditions and preserved semantics. |
-| `plan.task.ordered_steps` | label | 有序代码步骤 | Ordered Code Steps | Ordered object, Action, and semantic-effect steps. |
-| `plan.task.pseudocode` | label | 伪代码与调用顺序 | Pseudocode and Call Order | Included only to remove implementation ambiguity. |
-| `plan.task.project_example` | label | 项目内现有示例及采用原因 | Existing Project Example and Why It Applies | Project precedent and why it applies. |
-| `plan.task.failure_cleanup` | label | 失败、取消与清理 | Failure, Cancellation, and Cleanup | Runtime failure, cancellation, and cleanup semantics. |
-| `plan.task.lifecycle` | label | 并发、分布式或生命周期考虑 | Concurrency, Distribution, or Lifecycle Considerations | Included only when the Task actually has this dimension. |
+| `plan.task.implementation_requirements` | label | 实施要求与注意事项 | Implementation Requirements and Notes | Direct Task requirements and references to specific Plan subsections when needed. |
 | `plan.task.local_validation` | label | 局部验证方式 | Local Validation Method | Validation proportionate to one Task's risk. |
 | `plan.task.redesign_stop` | label | 重新设计停止条件 | Redesign Stop Conditions | Stop and return to planning instead of designing in Code. |
 | `plan.task.decomposition_rationale` | label | 拆分说明 | Decomposition Rationale | Why change points were combined or not split further. |
 | `plan.non_code_task.card` | label | 非源码修改卡片 | Non-Code Change Card | Non-code modification information container. |
-| `plan.non_code_task.object_location` | label | 改动对象与位置 | Change Object and Location | File or resource plus heading, key, or item. |
-| `plan.non_code_task.intended_change` | label | 目标修改 | Intended Change | Add, remove, replace, or converge content and meaning. |
+| `plan.non_code_task.change_points` | label | 对应改动点 | Related Change Points | Per-item file or resource, exact location, action, and expected outcome, with a reference to the corresponding Implementation Targets subsection. |
 | `plan.non_code_task.must_preserve` | label | 必须保留 | Must Preserve | Required content or behavior that cannot be weakened. |
 | `plan.non_code_task.must_not` | label | 不得引入或必须删除 | Must Not Introduce / Must Remove | Prohibited additions and required removals. |
 | `plan.non_code_task.dependencies` | label | 依赖 | Dependencies | Actual prerequisite or product dependencies. |
