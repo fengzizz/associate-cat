@@ -183,4 +183,4 @@ Cat 提供的是 Skill，不包含 Agent 运行时、自动跨会话记忆或无
 
 ## 许可证
 
-MIT，详见 [LICENSE](LICENSE)。
+[MITNC](LICENSE)
