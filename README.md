@@ -192,4 +192,4 @@ Bring questions and feedback to [Discussions](https://github.com/fengzizz/associ
 
 ## License
 
-MIT — see [LICENSE](LICENSE).
+[MITNC](LICENSE)
